@@ -1,0 +1,20 @@
+# URL Shortener – Python
+
+This project is a simple URL shortener written in Python using the `pyshorteners` library.
+
+## Description
+The application shortens long URLs using public URL shortening services such as TinyURL and is.gd.
+No API key is required.
+
+## Features
+- Uses multiple URL shortening services
+- Automatic fallback if a service fails
+- Simple and clean Python code
+
+## Requirements
+- Python 3.9+
+- pyshorteners
+
+## Installation
+```bash
+pip install pyshorteners
